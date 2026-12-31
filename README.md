@@ -3,7 +3,7 @@
 
 
 
-<img src="https://files.catbox.moe/ojuj5n.jpeg" width="400" height="170">
+<img src="https://i.postimg.cc/T1500rV9/960B630D-9CD1-4309-865E-4FFED835D74C.jpg" width="380" height="260">
 
 
 [ata](https://mike.atabook.org)‎ ‎ [info](https://guns.lol/dsaf)
